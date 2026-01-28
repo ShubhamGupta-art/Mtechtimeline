@@ -45,6 +45,7 @@ const Login = () => {
                                     id="email"
                                     type="email"
                                     required
+                                    autoComplete="username"
                                     className="w-full pl-10 pr-4 py-3 rounded-xl bg-neutral-900 border border-neutral-800 focus:border-accent focus:ring-1 focus:ring-accent outline-none transition-all"
                                     placeholder="student@university.edu"
                                     value={email}
@@ -63,6 +64,7 @@ const Login = () => {
                                     id="password"
                                     type="password"
                                     required
+                                    autoComplete="current-password"
                                     className="w-full pl-10 pr-4 py-3 rounded-xl bg-neutral-900 border border-neutral-800 focus:border-accent focus:ring-1 focus:ring-accent outline-none transition-all"
                                     placeholder="••••••••"
                                     value={password}
